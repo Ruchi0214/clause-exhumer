@@ -1,0 +1,12 @@
+﻿{
+  "name": "Property-Based Test Guard",
+  "description": "Runs fast-check property tests automatically whenever lib/exhumer.ts is saved",
+  "trigger": {
+    "type": "fileSave",
+    "filePattern": "lib/exhumer.ts"
+  },
+  "action": {
+    "type": "shellCommand",
+    "command": "npx vitest run tests/exhumer.pbt.test.ts"
+  }
+}

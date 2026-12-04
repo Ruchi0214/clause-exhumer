@@ -1,0 +1,191 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Update `next.config.ts` for static export": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414617821
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414624747
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414917889
+      }
+    ],
+    "2.1 Implement `lib/exhumer.ts`": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414617985
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414625154
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414918235
+      }
+    ],
+    "2.2 Implement `lib/samples.ts`": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414618121
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414922307
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796415266058
+      }
+    ],
+    "3.1 Add Vitest setup and `tests/exhumer.pbt.test.ts`, then run it until it passes": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414618230
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796415269682
+      },
+      {
+        "executionId": "d091d7b6-8a94-4fe3-80db-8e8dfb78b860",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796415613193
+      },
+      {
+        "executionId": "d091d7b6-8a94-4fe3-80db-8e8dfb78b860",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796416071373
+      }
+    ],
+    "4.1 Implement the layout, global styles, and CRT overlay": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414618347
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414922800
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796415266521
+      }
+    ],
+    "4.2 Implement the Header and its child components": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414618577
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796415270460
+      },
+      {
+        "executionId": "d091d7b6-8a94-4fe3-80db-8e8dfb78b860",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796415613493
+      },
+      {
+        "executionId": "d091d7b6-8a94-4fe3-80db-8e8dfb78b860",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796416071737
+      }
+    ],
+    "4.3 Implement the Archive Bar, Clause Stream, Clause Card, and Vital Signs components": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414618677
+      },
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796415270963
+      },
+      {
+        "executionId": "d091d7b6-8a94-4fe3-80db-8e8dfb78b860",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796415613630
+      },
+      {
+        "executionId": "d091d7b6-8a94-4fe3-80db-8e8dfb78b860",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796416071897
+      }
+    ],
+    "4.4 Implement `app/page.tsx` and wire the app together": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414618794
+      },
+      {
+        "executionId": "d091d7b6-8a94-4fe3-80db-8e8dfb78b860",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796416075932
+      },
+      {
+        "executionId": "d091d7b6-8a94-4fe3-80db-8e8dfb78b860",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796416165633
+      }
+    ],
+    "5.1 Run the static build and the test suite": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414618905
+      }
+    ],
+    "1. Configure the static export build": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796414918017
+      }
+    ],
+    "2. Implement the engine and sample library": [
+      {
+        "executionId": "89013526-4aa0-4a0e-89e2-05c09965d9aa",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796415266218
+      }
+    ],
+    "3. Set up Vitest and the fast-check suite": [
+      {
+        "executionId": "d091d7b6-8a94-4fe3-80db-8e8dfb78b860",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796416071570
+      }
+    ],
+    "4. Build the user interface": [
+      {
+        "executionId": "d091d7b6-8a94-4fe3-80db-8e8dfb78b860",
+        "chatSessionId": "sess_d780c790-775a-45e6-9e3e-54708833eb6d",
+        "timestamp": 1796416165749
+      }
+    ]
+  }
+}
